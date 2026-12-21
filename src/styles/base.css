@@ -1,0 +1,48 @@
+/* ------------------------------------------------------------------ */
+/* Tokens                                                              */
+/* ------------------------------------------------------------------ */
+
+:root {
+  --paper: #eef0ea;
+  --white: #fbfcf8;
+  --ink: #16243a;
+  --ink-soft: #44546a;
+  --line: rgba(22, 36, 58, 0.16);
+
+  --cobalt: #2149d8;
+  --cobalt-strong: #17369f;
+  --cobalt-soft: #dfe5ff;
+  --cobalt-on: #ffffff;
+
+  --signal: #cf3a1c;
+  --signal-strong: #8f250f;
+  --signal-soft: #ffe0d6;
+  --signal-on: #ffffff;
+
+  --gold: #f0b429;
+  --gold-strong: #775400;
+  --gold-soft: #ffeec2;
+  --gold-on: #16243a;
+
+  --teal: #0f766e;
+  --teal-strong: #0a554f;
+  --teal-soft: #ccebe3;
+  --teal-on: #ffffff;
+
+  --plum: #6d3bb5;
+  --plum-strong: #4e2789;
+  --plum-soft: #eadffa;
+  --plum-on: #ffffff;
+
+  --accent: var(--cobalt);
+  --accent-strong: var(--cobalt-strong);
+  --accent-soft: var(--cobalt-soft);
+  --on-accent: var(--cobalt-on);
+
+  --font-display: 'Bricolage Grotesque Variable', 'Trebuchet MS', sans-serif;
+  --font-body: 'Source Serif 4 Variable', Georgia, serif;
+
+  --maxw: 1320px;
+  --gutter: clamp(18px, 4vw, 56px);
+  --focus: #17369f;
+}
