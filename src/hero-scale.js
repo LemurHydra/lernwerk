@@ -1,0 +1,1 @@
+__CONTENT_src/hero-scale.js__
